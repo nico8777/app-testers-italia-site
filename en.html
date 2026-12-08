@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>App Testers Italia – Apply to test Android apps</title>
+  <meta name="description" content="App Testers Italia is a community for Android app testing. Apply to test new builds through Google Play Beta or APKs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <header class="container">
+    <div class="hero">
+      <div>
+        <span class="badge">🐞 App Testers Italia • Community</span>
+        <h1>Become an app tester for <span style="background:linear-gradient(135deg,#5eead4,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent">ANDROID</span></h1>
+        <p class="lead">Join the Italian community for <strong>Android app testing</strong>. Apply to try new apps early, report bugs, and help improve them.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#apply">Apply now</a>
+          <a class="btn btn-secondary" href="https://www.facebook.com/groups/2925527610953700?locale=en_US" target="_blank" rel="noopener">Visit the Facebook group</a>
+        </div>
+        <p class="notice" style="margin-top:10px">Static site with no tracking. Open-source code on GitHub Pages.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 6px">What we offer</h3>
+        <ul class="list">
+          <li>✅ Access through <strong>Google Play Beta</strong> and APKs</li>
+          <li>✅ Templates and tools for useful <strong>bug reports</strong> (Logcat, device information)</li>
+          <li>✅ FAQs and guides for common Android issues</li>
+          <li>✅ Meet developers and other Android testers</li>
+        </ul>
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+          <span class="chip">Android</span><span class="chip">ADB/Logcat</span><span class="chip">QA</span><span class="chip">Automation</span><span class="chip">Accessibility</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section" id="how">
+      <h2>How it works</h2>
+      <div class="grid grid-3">
+        <div class="card"><strong>1) Apply</strong><br><span class="muted">Fill in the form with your devices and interests.</span></div>
+        <div class="card"><strong>2) Get matched</strong><br><span class="muted">We’ll contact you when an Android project matches your profile.</span></div>
+        <div class="card"><strong>3) Testing</strong><br><span class="muted">Try a build through Google Play Beta or an APK, then share feedback and report bugs using our templates.</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="apply">
+      <h2>Android tester application</h2>
+      <p class="muted" style="margin-top:-6px">Fill in the form to join our tester list.</p>
+
+      <div id="status-ok" class="success">✅ Application sent! Opening the confirmation page…</div>
+      <div id="status-ko" class="error">⚠️ The application could not be sent. Try again shortly or post in the group.</div>
+
+      <form id="applyForm" novalidate>
+        <div class="field-row">
+          <div><label for="name">Full name</label><input id="name" name="name" required placeholder="Alex Morgan"></div>
+          <div><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="alex@example.com"></div>
+        </div>
+
+        <div class="field-row">
+          <div><label for="country">City / country</label><input id="country" name="country" placeholder="Palermo, Italy"></div>
+          <div><label for="timezone">Time zone</label>
+            <select id="timezone" name="timezone">
+              <option value="Europe/Rome">Europe/Rome (CET/CEST)</option><option value="UTC">UTC</option>
+              <option value="Europe/Berlin">Europe/Berlin</option><option value="America/New_York">America/New_York</option>
+              <option value="Asia/Tokyo">Asia/Tokyo</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div><label for="devices">Your Android devices</label><input id="devices" name="devices" placeholder="Pixel 7 (Android 14), Galaxy S21 (Android 13)"></div>
+          <div><label for="experience">Testing experience</label>
+            <select id="experience" name="experience">
+              <option value="Principiante">Beginner</option><option value="Intermedio">Intermediate</option><option value="Avanzato">Advanced</option><option value="Professionista QA">QA professional</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div>
+            <label for="focus">Areas of interest</label>
+            <select id="focus" name="focus" multiple style="min-height:120px">
+              <option>Android</option>
+              <option value="Automazione (Appium/ADB)">Automation (Appium/ADB)</option>
+              <option value="Usabilità/UX">Usability / UX</option>
+              <option value="Accessibilità">Accessibility</option>
+              <option>Performance</option>
+              <option value="Sicurezza">Security</option>
+              <option value="Compatibilità dispositivi">Device compatibility</option>
+            </select>
+            <div class="notice">Hold Ctrl or Cmd to select more than one.</div>
+          </div>
+          <div><label for="links">Useful links (GitHub, portfolio, LinkedIn)</label><input id="links" name="links" placeholder="https://github.com/your-username"></div>
+        </div>
+
+        <div><label for="notes">Notes (availability, languages, apps you’ve tested…)</label>
+          <textarea id="notes" name="notes" placeholder="Tell us a little more"></textarea></div>
+
+        <!-- Honeypot anti-spam -->
+        <div style="position:absolute;left:-5000px" aria-hidden="true">
+          <label>Leave this field empty<input type="text" name="_gotcha"></label>
+        </div>
+
+        <div class="inline">
+          <input id="consent" name="consent" type="checkbox" required>
+          <label for="consent" class="muted">I consent to my data being processed solely so I can be contacted about Android app testing. <a href="privacy-en.html">Privacy</a></label>
+        </div>
+
+        <input type="hidden" name="source" value="github-pages">
+        <button class="btn btn-primary" type="submit">Submit application</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:40px 20px;border-top:1px solid rgba(148,163,184,.18)">
+      <span>© <span id="y"></span> App Testers Italia • by Cassata404</span>
+      <span class="muted">Static site hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="form.js" defer></script>
+</body>
+</html>
